@@ -1,0 +1,164 @@
+skill_name,category,sector,difficulty_level,demand_level,skill_type
+Python,Programming,Technology,Beginner to Advanced,Very High,Technical
+Machine Learning,AI/ML,Technology,Advanced,Very High,Technical
+Deep Learning,AI/ML,Technology,Advanced,Very High,Technical
+SQL,Database,Technology,Beginner to Intermediate,Very High,Technical
+Pandas,Data Science,Technology,Intermediate,High,Technical
+NumPy,Data Science,Technology,Intermediate,High,Technical
+TensorFlow,AI/ML,Technology,Advanced,High,Technical
+PyTorch,AI/ML,Technology,Advanced,High,Technical
+React,Web Development,Technology,Intermediate,Very High,Technical
+Node.js,Web Development,Technology,Intermediate,Very High,Technical
+Java,Programming,Technology,Intermediate to Advanced,Very High,Technical
+Docker,DevOps,Technology,Intermediate,Very High,Technical
+Kubernetes,DevOps,Technology,Advanced,Very High,Technical
+AWS,Cloud Computing,Technology,Intermediate to Advanced,Very High,Technical
+Data Analysis,Data Science,Cross-Sector,Intermediate,Very High,Technical
+JavaScript,Web Development,Technology,Beginner to Advanced,Very High,Technical
+TypeScript,Web Development,Technology,Intermediate,High,Technical
+C++,Programming,Technology,Advanced,High,Technical
+C#,Programming,Technology,Intermediate to Advanced,High,Technical
+R Programming,Data Science,Technology/Research,Intermediate,High,Technical
+Scala,Programming,Technology,Advanced,Medium,Technical
+Go (Golang),Programming,Technology,Intermediate,High,Technical
+Rust,Programming,Technology,Advanced,Medium,Technical
+Swift,Mobile Development,Technology,Intermediate,High,Technical
+Kotlin,Mobile Development,Technology,Intermediate,High,Technical
+Flutter,Mobile Development,Technology,Intermediate,High,Technical
+React Native,Mobile Development,Technology,Intermediate,High,Technical
+Angular,Web Development,Technology,Intermediate,High,Technical
+Vue.js,Web Development,Technology,Beginner to Intermediate,High,Technical
+Django,Web Development,Technology,Intermediate,High,Technical
+FastAPI,Web Development,Technology,Intermediate,High,Technical
+Spring Boot,Web Development,Technology,Intermediate,High,Technical
+GraphQL,API Development,Technology,Intermediate,High,Technical
+REST API Design,API Development,Technology,Intermediate,Very High,Technical
+Microservices,Software Architecture,Technology,Advanced,High,Technical
+Azure,Cloud Computing,Technology,Intermediate to Advanced,Very High,Technical
+Google Cloud Platform,Cloud Computing,Technology,Intermediate to Advanced,High,Technical
+Terraform,DevOps/IaC,Technology,Intermediate,High,Technical
+Ansible,DevOps,Technology,Intermediate,High,Technical
+Jenkins,DevOps/CI-CD,Technology,Intermediate,High,Technical
+Git,Version Control,Technology,Beginner,Very High,Technical
+Linux/Unix,Operating Systems,Technology,Intermediate,Very High,Technical
+Cybersecurity,Security,Cross-Sector,Advanced,Very High,Technical
+Network Security,Security,Technology,Advanced,High,Technical
+Ethical Hacking,Security,Technology,Advanced,High,Technical
+Blockchain,Emerging Tech,Technology/Finance,Advanced,High,Technical
+Web3,Emerging Tech,Technology/Finance,Advanced,Medium,Technical
+Natural Language Processing,AI/ML,Technology,Advanced,High,Technical
+Computer Vision,AI/ML,Technology,Advanced,High,Technical
+Reinforcement Learning,AI/ML,Technology,Advanced,Medium,Technical
+Data Visualization,Data Science,Cross-Sector,Intermediate,High,Technical
+Tableau,Data Visualization,Business/Technology,Beginner to Intermediate,High,Technical
+Power BI,Data Visualization,Business/Technology,Beginner to Intermediate,High,Technical
+Excel Advanced,Productivity,Cross-Sector,Intermediate,Very High,Technical
+MongoDB,Database,Technology,Intermediate,High,Technical
+PostgreSQL,Database,Technology,Intermediate,High,Technical
+Redis,Database,Technology,Intermediate,High,Technical
+Elasticsearch,Database/Search,Technology,Intermediate,High,Technical
+Apache Kafka,Data Engineering,Technology,Advanced,High,Technical
+Apache Spark,Data Engineering,Technology,Advanced,High,Technical
+Airflow,Data Engineering,Technology,Intermediate,High,Technical
+dbt (Data Build Tool),Data Engineering,Technology,Intermediate,High,Technical
+Statistics,Mathematics,Cross-Sector,Intermediate,Very High,Analytical
+Mathematics,Core Skills,Cross-Sector,Varies,Very High,Analytical
+Linear Algebra,Mathematics,Cross-Sector,Intermediate,High,Analytical
+Calculus,Mathematics,Cross-Sector,Intermediate,High,Analytical
+Probability Theory,Mathematics,Cross-Sector,Intermediate,High,Analytical
+Business Intelligence,Analytics,Business/Technology,Intermediate,High,Analytical
+A/B Testing,Analytics,Cross-Sector,Intermediate,High,Analytical
+Financial Modeling,Finance,Finance/Business,Advanced,High,Analytical
+Accounting,Finance,Finance/Business,Intermediate,Very High,Analytical
+Financial Analysis,Finance,Finance/Business,Intermediate,High,Analytical
+Risk Management,Risk,Cross-Sector,Advanced,High,Analytical
+Actuarial Science,Finance/Risk,Finance/Insurance,Advanced,High,Analytical
+Econometrics,Economics,Finance/Research,Advanced,Medium,Analytical
+Market Research,Research,Business/Marketing,Intermediate,High,Analytical
+Quantitative Research,Research,Cross-Sector,Advanced,High,Analytical
+Project Management,Management,Cross-Sector,Intermediate,Very High,Managerial
+Agile Methodology,Project Management,Cross-Sector,Intermediate,Very High,Managerial
+Scrum,Project Management,Cross-Sector,Intermediate,Very High,Managerial
+Kanban,Project Management,Cross-Sector,Beginner,High,Managerial
+PMP Certification,Project Management,Cross-Sector,Advanced,High,Managerial
+Strategic Planning,Strategy,Cross-Sector,Advanced,Very High,Managerial
+Change Management,Management,Cross-Sector,Advanced,High,Managerial
+Operations Management,Operations,Cross-Sector,Intermediate,High,Managerial
+Supply Chain Management,Logistics,Cross-Sector,Intermediate,High,Managerial
+Product Management,Product,Technology/Business,Intermediate to Advanced,Very High,Managerial
+Team Leadership,Leadership,Cross-Sector,Intermediate,Very High,Soft Skill
+Communication,Soft Skills,Cross-Sector,Beginner,Very High,Soft Skill
+Critical Thinking,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Problem Solving,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Emotional Intelligence,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Negotiation,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Public Speaking,Communication,Cross-Sector,Intermediate,High,Soft Skill
+Time Management,Productivity,Cross-Sector,Beginner,Very High,Soft Skill
+Collaboration,Soft Skills,Cross-Sector,Beginner,Very High,Soft Skill
+Adaptability,Soft Skills,Cross-Sector,Beginner,Very High,Soft Skill
+Creativity,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Decision Making,Soft Skills,Cross-Sector,Intermediate,Very High,Soft Skill
+Conflict Resolution,Soft Skills,Cross-Sector,Intermediate,High,Soft Skill
+Mentoring & Coaching,Leadership,Cross-Sector,Advanced,High,Soft Skill
+Digital Marketing,Marketing,Business/Marketing,Intermediate,Very High,Domain
+SEO/SEM,Marketing,Business/Marketing,Intermediate,High,Domain
+Content Marketing,Marketing,Business/Marketing,Beginner to Intermediate,High,Domain
+Social Media Marketing,Marketing,Business/Marketing,Beginner,High,Domain
+Email Marketing,Marketing,Business/Marketing,Beginner,High,Domain
+Brand Management,Marketing,Business/Marketing,Intermediate,High,Domain
+CRM (Customer Relationship Management),Sales/Marketing,Cross-Sector,Intermediate,High,Domain
+Sales Strategy,Sales,Business,Intermediate,Very High,Domain
+UI/UX Design,Design,Technology/Business,Intermediate,Very High,Domain
+Figma,Design,Technology/Business,Beginner to Intermediate,High,Technical
+Adobe Creative Suite,Design,Creative/Business,Intermediate,High,Technical
+Graphic Design,Design,Creative/Cross-Sector,Intermediate,High,Domain
+Video Production,Media,Creative/Cross-Sector,Intermediate,High,Domain
+Photography,Media,Creative/Cross-Sector,Beginner to Advanced,Medium,Domain
+3D Modeling,Design/Engineering,Cross-Sector,Advanced,High,Technical
+AutoCAD,Engineering,Engineering,Intermediate,High,Technical
+SolidWorks,Engineering,Engineering,Advanced,High,Technical
+MATLAB,Engineering/Science,Engineering/Research,Intermediate,High,Technical
+Embedded Systems,Engineering,Engineering/Technology,Advanced,High,Technical
+IoT (Internet of Things),Engineering,Cross-Sector,Intermediate,High,Technical
+Robotics,Engineering,Engineering/Technology,Advanced,Medium,Technical
+Healthcare Informatics,Healthcare,Healthcare/Technology,Advanced,High,Domain
+Clinical Research,Research,Healthcare,Advanced,High,Domain
+Epidemiology,Public Health,Healthcare,Advanced,Medium,Analytical
+Bioinformatics,Biotechnology,Healthcare/Research,Advanced,High,Technical
+Legal Research,Legal,Legal/Cross-Sector,Advanced,High,Domain
+Compliance & Regulatory,Legal/Compliance,Cross-Sector,Advanced,High,Domain
+Contract Management,Legal/Business,Cross-Sector,Intermediate,High,Domain
+Technical Writing,Communication,Cross-Sector,Intermediate,High,Domain
+Grant Writing,Communication,Non-Profit/Research,Advanced,Medium,Domain
+Business Writing,Communication,Cross-Sector,Intermediate,Very High,Domain
+Research Methodology,Research,Cross-Sector,Intermediate,High,Analytical
+Academic Writing,Communication,Education/Research,Intermediate,High,Domain
+Curriculum Development,Education,Education,Advanced,Medium,Domain
+Instructional Design,Education,Education/Corporate,Intermediate,High,Domain
+E-Learning Development,Education,Education/Technology,Intermediate,High,Domain
+Language Skills (English),Languages,Cross-Sector,Varies,Very High,Soft Skill
+Language Skills (Mandarin),Languages,Cross-Sector,Advanced,High,Soft Skill
+Language Skills (Spanish),Languages,Cross-Sector,Intermediate,High,Soft Skill
+Language Skills (French),Languages,Cross-Sector,Intermediate,High,Soft Skill
+Language Skills (Arabic),Languages,Cross-Sector,Advanced,High,Soft Skill
+Environmental Analysis,Environment,Environmental/Government,Advanced,High,Domain
+GIS (Geographic Information Systems),Geospatial,Cross-Sector,Intermediate,High,Technical
+Remote Sensing,Geospatial,Environmental/Defense,Advanced,Medium,Technical
+Agricultural Technology,AgriTech,Agriculture/Technology,Intermediate,Medium,Domain
+Food Safety & Quality,Food Science,Food & Beverage,Intermediate,High,Domain
+Lean Six Sigma,Process Improvement,Cross-Sector,Intermediate,High,Domain
+Total Quality Management,Quality,Manufacturing/Cross-Sector,Intermediate,High,Domain
+ERP Systems (SAP),Enterprise Software,Cross-Sector,Advanced,High,Technical
+Salesforce CRM,Enterprise Software,Business/Technology,Intermediate,High,Technical
+ServiceNow,IT Service Management,Technology,Intermediate,High,Technical
+ITIL Framework,IT Management,Technology,Intermediate,High,Domain
+Prompt Engineering,AI/ML,Cross-Sector,Beginner to Intermediate,Very High,Technical
+MLOps,AI/ML,Technology,Advanced,High,Technical
+LLM Fine-Tuning,AI/ML,Technology,Advanced,High,Technical
+Generative AI,AI/ML,Cross-Sector,Intermediate,Very High,Technical
+Edge Computing,Cloud/Technology,Technology,Advanced,Medium,Technical
+Quantum Computing,Emerging Tech,Technology/Research,Advanced,Low,Technical
+AR/VR Development,Emerging Tech,Technology/Gaming,Advanced,Medium,Technical
+Game Development,Gaming,Technology/Entertainment,Intermediate to Advanced,Medium,Technical
+Unity,Game Development,Technology/Entertainment,Intermediate,Medium,Technical
+Unreal Engine,Game Development,Technology/Entertainment,Advanced,Medium,Technical
